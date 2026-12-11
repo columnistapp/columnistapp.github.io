@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://columnistapp.github.io/lotto/sitemap.xml
+Sitemap: https://columnistapp.github.io/sitemap.xml
